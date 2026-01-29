@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background: #f9f9f9;
+    color: #333;
+}
+.header {
+    background: #1a1a1a;
+    color: white;
+    padding: 20px 0;
+}
+.container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo {
+    font-size: 24px;
+}
+.nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.nav a:hover {
+    text-decoration: underline;
+}
+.hero {
+    background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF9m1-mVCyIFO24UQAy8l3DSX6iDERRaHy6g&s') center/cover;
+    height: 350px;
+    color:black;
+    text-align: center;
+    padding: 80px 0;
+}
+.rooms {
+    padding: 40px 0;
+    text-align: center;
+}
+.rooms h2{
+    text-decoration: underline;
+    font-size: 25px;
+}
+.room-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 200px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.amentities {
+    padding: 40px 0;
+    text-align: center;
+}
+.amentities h2{
+    text-decoration: underline;
+    font-size: 25px;
+}
+.booking {
+    padding: 40px 0;
+    background: #eee;
+    text-align: center;
+}
+.booking  h2{
+    text-decoration: underline;
+}
+.booking input {
+    padding: 10px;
+    margin: 10px 0;
+    width: 80%;
+    max-width: 300px;
+    border: 1px solid black;
+}
+.booking button {
+    padding: 10px 20px;
+    background: #007BFF;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+}
+.contact {
+    padding: 30px 0;
+    text-align: center;
+}
+.contact h2{
+    text-decoration: underline;
+}   
+.footer {
+    background: #1a1a1a;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.footer p {
+    margin: 0;
+}
+@media (max-width: 768px) {
+    .room-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 80%;
+    }
+}
+
+
